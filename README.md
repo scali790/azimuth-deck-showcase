@@ -8,6 +8,12 @@
 
 [Visit Azimuth Deck](https://www.azimuthdeck.com/)
 
+## Product screenshot
+
+[![Azimuth Deck’s public intelligence map interface](https://www.azimuthdeck.com/images/map-hero.webp)](https://www.azimuthdeck.com/)
+
+*Screenshot from the public Azimuth Deck website. The worked example below uses a fictional weather notice.*
+
 ## The problem
 
 When information is scattered across maps, dashboards and alerts, it takes work to tell which signals matter and how recently they were updated.
