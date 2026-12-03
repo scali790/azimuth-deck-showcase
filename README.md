@@ -2,6 +2,10 @@
 
 **An operational workspace for maps, alerts and AI-assisted signal analysis.**
 
+![Synthetic weather data and schematic map · no live operations](assets/workflow-mockup.svg)
+
+*Illustrative mockup with fictional data. It shows the workflow, not a screenshot of the product.*
+
 [Visit Azimuth Deck](https://www.azimuthdeck.com/)
 
 ## The problem
